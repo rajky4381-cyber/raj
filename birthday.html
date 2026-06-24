@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Draksha ❤️</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+    font-family:Arial,sans-serif;
+    text-align:center;
+    color:white;
+}
+.container{
+    padding:20px;
+}
+img{
+    width:280px;
+    height:350px;
+    object-fit:cover;
+    border-radius:20px;
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+}
+h1{
+    margin-top:20px;
+}
+#message{
+    font-size:22px;
+    margin:20px;
+    min-height:120px;
+}
+button{
+    padding:15px 30px;
+    font-size:18px;
+    border:none;
+    border-radius:30px;
+    background:#ff4081;
+    color:white;
+    cursor:pointer;
+}
+button:hover{
+    background:#e91e63;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎂 Happy Birthday Draksha ❤️</h1>
+
+<img id="photo" src="photo1.jpeg">
+
+<div id="message">
+Raj ki taraf se ek chhota sa surprise ❤️
+</div>
+
+<button onclick="nextWish()">Click For Next Surprise 🎁</button>
+
+<audio autoplay loop controls>
+    <source src="samjhawan.mp3" type="audio/mpeg">
+</audio>
+
+</div>
+
+<script>
+
+const wishes = [
+
+"🎉 Happy Birthday Draksha! Tumhari muskaan meri duniya ki sabse khoobsurat cheez hai. ❤️",
+
+"🌹 Har din tumhare liye khushiyan, pyaar aur kamyabi lekar aaye. Happy Birthday! 🎂",
+
+"✨ Bhagwan tumhari har dua poori kare aur tum hamesha muskurati raho.",
+
+"💖 Tum meri zindagi ki sabse pyari kahani ho. Happy Birthday Meri Jaan!",
+
+"🎁 Aaj ka din utna hi khaas ho jitni tum meri zindagi mein ho.",
+
+"🌈 Har pal tumhare chehre par muskaan bani rahe, yahi meri dua hai.",
+
+"💫 Tumhare saare sapne sach hon aur tum hamesha khush raho.",
+
+"🥰 Tumhare saath bitaya har pal mere liye ek khoobsurat yaad hai.",
+
+"❤️ Aaj tumhara birthday hai, lekin gift mujhe mila hai kyunki meri zindagi mein tum ho.",
+
+"👑 Happy Birthday Draksha! Tum hamesha meri Queen rahogi. I Love You Forever ❤️ — Raj"
+];
+
+const photos = [
+"photo1.jpeg",
+"photo2.jpeg",
+"photo3.jpeg",
+"photo4.jpeg"
+"photo5.jpeg"
+];
+
+let count = 0;
+
+function nextWish(){
+
+if(count < wishes.length){
+
+document.getElementById("message").innerHTML = wishes[count];
+
+document.getElementById("photo").src = photos[count % photos.length];
+
+count++;
+
+}else{
+
+document.getElementById("message").innerHTML =
+"💖 Draksha, tum meri zindagi ki sabse khoobsurat khushi ho. Happy Birthday My Love! ❤️<br><br>— Raj";
+
+}
+}
+</script>
+
+</body>
+</html>
